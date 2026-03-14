@@ -1,0 +1,102 @@
+[
+  {
+    "word": "abundant",
+    "meaning": "풍부한",
+    "options": ["부족한", "풍부한", "빈약한", "적은"]
+  },
+  {
+    "word": "accomplish",
+    "meaning": "성취하다",
+    "options": ["실패하다", "성취하다", "포기하다", "연기하다"]
+  },
+  {
+    "word": "accurate",
+    "meaning": "정확한",
+    "options": ["정확한", "부정확한", "대충의", "추정의"]
+  },
+  {
+    "word": "acquire",
+    "meaning": "획득하다",
+    "options": ["잃다", "버리다", "획득하다", "거절하다"]
+  },
+  {
+    "word": "adapt",
+    "meaning": "적응하다",
+    "options": ["거부하다", "적응하다", "변화를 주다", "유지하다"]
+  },
+  {
+    "word": "adequate",
+    "meaning": "충분한",
+    "options": ["부족한", "충분한", "과도한", "적절하지 않은"]
+  },
+  {
+    "word": "adjacent",
+    "meaning": "인접한",
+    "options": ["먼", "인접한", "분리된", "떨어진"]
+  },
+  {
+    "word": "administer",
+    "meaning": "관리하다",
+    "options": ["무시하다", "관리하다", "파괴하다", "포기하다"]
+  },
+  {
+    "word": "advocate",
+    "meaning": "옹호하다",
+    "options": ["비난하다", "옹호하다", "무시하다", "반대하다"]
+  },
+  {
+    "word": "affect",
+    "meaning": "영향을 미치다",
+    "options": ["영향을 미치다", "무시하다", "변화를 주지 않다", "유지하다"]
+  },
+  {
+    "word": "aggregate",
+    "meaning": "총합의",
+    "options": ["개별의", "총합의", "부분의", "분리된"]
+  },
+  {
+    "word": "alienate",
+    "meaning": "소외시키다",
+    "options": ["친근하게 하다", "소외시키다", "통합시키다", "수용하다"]
+  },
+  {
+    "word": "alleviate",
+    "meaning": "완화시키다",
+    "options": ["악화시키다", "완화시키다", "유지하다", "증가시키다"]
+  },
+  {
+    "word": "allocate",
+    "meaning": "할당하다",
+    "options": ["회수하다", "할당하다", "보류하다", "거절하다"]
+  },
+  {
+    "word": "alter",
+    "meaning": "변경하다",
+    "options": ["유지하다", "변경하다", "보호하다", "복원하다"]
+  },
+  {
+    "word": "ambiguous",
+    "meaning": "모호한",
+    "options": ["명확한", "모호한", "정확한", "특정한"]
+  },
+  {
+    "word": "amend",
+    "meaning": "수정하다",
+    "options": ["유지하다", "수정하다", "삭제하다", "무시하다"]
+  },
+  {
+    "word": "analyze",
+    "meaning": "분석하다",
+    "options": ["무시하다", "분석하다", "종합하다", "거절하다"]
+  },
+  {
+    "word": "annoy",
+    "meaning": "귀찮게 하다",
+    "options": ["기쁘게 하다", "귀찮게 하다", "도와주다", "칭찬하다"]
+  },
+  {
+    "word": "anticipate",
+    "meaning": "예상하다",
+    "options": ["무시하다", "예상하다", "기억하다", "거절하다"]
+  }
+]
